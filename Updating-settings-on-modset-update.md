@@ -17,6 +17,7 @@ When performing any mod update that could introduce CBA setting changes (eg. vir
    * If any changes are shown, this indicates problems, ie.
       1. Typo was made while making manual changes to `cba_settings.sqf`
       1. Invalid setting value was specified while making manual changes
+      1. Settings were not updated after a previous mod update
       1. etc.
    * Resolve the change according to your best judgement, **commit and push it now, separately from later changes**
    * After the commit, do the copy/pasting to-and-from game (steps 2-7) again, verify that no changes show anymore
